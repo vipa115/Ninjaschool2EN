@@ -1,6 +1,4 @@
 # Ninjaschool2EN
-**Play online:** https://vipa115.github.io/Ninjaschool2EN/
-
 Play as Onda, train at Hirosaki Ninja School and defeat dark forces.
 Ninja School 2 (English Version) - Classic J2ME Action RPG
 Genre: Action / Platformer / RPG
